@@ -1,4 +1,4 @@
-const myModule = require('./myModule');
+const myModule = require('./my-module');
 const dir = process.argv[2];
 const fileExtension = process.argv[3];
 
