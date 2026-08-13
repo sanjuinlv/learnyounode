@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "bl": "^6.1.4",
+    "through2-map": "^4.0.0"
+  }
+}
